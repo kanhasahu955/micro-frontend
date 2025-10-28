@@ -1,0 +1,6 @@
+host/node_modules
+host/.__mf__temp
+host/dist
+remote/node_modules
+remote/.__mf__temp
+remote/dist
